@@ -66,7 +66,7 @@
 
 Aniwaffle provides Japanese and English anime‑style text‑to‑speech services powered by Narya.ai. It offers expressive AI‑generated voice samples for companions, games, and characters, with streaming capabilities and customizable voice designs. The platform targets developers creating immersive audio experiences in entertainment and interactive media.
 
-**Areas:** Text-to-Speech · Voice Cloning · AI Companions · VTuber · Real-time Streaming · Japanese · Adult Content
+**Areas:** Text-to-Speech · Voice Cloning · AI Companion · VTuber · Real-Time Streaming · Japanese · Adult Content
 
 ## Aniwaffle on APIs.io
 
@@ -130,32 +130,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.9** — strong · rubric 0.27.0 · scored 2026-12-22
+**Kin Score 58.7** — strong · rubric 0.43.0 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.5 |
+| Discoverability | 73.2 |
+| Contract quality | 55.7 |
 | Contract governance | 79.1 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 64.3 |
-| Access clarity | 73.2 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 71.4 |
+| Access clarity | 59.1 |
 
-**Agent readiness 22.8** — agent-aware
+**Agent readiness 19.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -167,8 +167,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 23.6** — AI & Biometrics
+**Regulatory alignment 18.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aniwaffle-com/](https://apis.io/providers/aniwaffle-com/).
 
